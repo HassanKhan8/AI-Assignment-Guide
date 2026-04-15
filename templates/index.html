@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assignment Guide | Gemini Tutor</title>
+    <meta name="description" content="AI-powered step-by-step guidance for your assignments. Powered by Gemini.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="logo-text">AI Assignment Guide</span>
+            <h1>Guided Intelligence</h1>
+            <p class="subtitle">Enter your assignment question below. Our AI Tutor will guide you through the process without giving away the answer.</p>
+        </header>
+
+        <main>
+            <div class="tutor-card">
+                <textarea id="question" placeholder="E.g., How do I implement a CNN for image classification?"></textarea>
+                
+                <button onclick="generate()" id="submit-btn">
+                    <span>Guide Me</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <span>Consulting Gemini AI...</span>
+                </div>
+            </div>
+
+            <div id="output"></div>
+        </main>
+
+        <footer style="margin-top: 4rem; text-align: center; color: var(--text-muted); font-size: 0.9rem;">
+            <p>&copy; 2026 AI Assignment Guide. Powered by Gemini 2.5 Flash.</p>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

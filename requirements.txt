@@ -1,0 +1,4 @@
+flask
+python-dotenv
+google-genai
+numpy>=1.26.0,<2.2.0
